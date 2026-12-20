@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>父承子液_父承子液品牌故事_族谱传承配方</title>
+<meta name="description" content="父承子液是专注家族传承配方的养生小瓶酒品牌，讲述父辈手作、子辈续写的故事，提供陈皮黄精、桂圆红枣等系列与年份陈藏。">
+<meta name="keywords" content="父承子液,传承配方,养生小瓶酒,家族手作,陈皮黄精,年份陈藏">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="父承子液｜父辈手作，子辈续写">
+<meta property="og:description" content="父承子液，一份写在老账本里的家族味道。古法慢酿，小瓶分装，代代相传。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.fuchengziye.example/">
+<style>
+:root{
+  --ink:#182430;
+  --ink-soft:#41525f;
+  --brand:#1f5f5b;
+  --brand-2:#2f8a7e;
+  --brand-3:#a9d6c9;
+  --gold:#b8863b;
+  --gold-soft:#e8c98d;
+  --bg:#f4f7f6;
+  --card:#ffffff;
+  --line:#dde5e3;
+  --shadow:0 10px 30px rgba(24,36,48,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .25vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;color:var(--brand-2)}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-3);color:#0d2b28}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,246,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;letter-spacing:.06em;color:var(--ink);text-decoration:none}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 60%,var(--gold));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 6px 14px rgba(31,95,91,.35);
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;letter-spacing:.22em;color:var(--ink-soft)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.05rem;cursor:pointer;
+}
+.nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:inline-block;padding:.45rem .72rem;border-radius:999px;font-size:.92rem;
+  color:var(--ink-soft);font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-3);color:#0d2b28;text-decoration:none}
+.nav-cta{
+  background:var(--brand)!important;color:#fff!important;font-weight:600;
+  box-shadow:0 8px 18px rgba(31,95,91,.28);
+}
+.nav-cta:hover{background:var(--brand-2)!important}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.6rem,6vw,5.2rem) 0 clamp(2.4rem,5vw,4.4rem);
+  background:
+    radial-gradient(1100px 520px at 88% -8%,rgba(168,214,201,.55),transparent 62%),
+    radial-gradient(760px 420px at 4% 112%,rgba(232,201,141,.42),transparent 60%),
+    linear-gradient(180deg,#eef5f3,#f8fbfa 70%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--brand);background:#fff;border:1px solid var(--brand-3);
+  padding:.32rem .8rem;border-radius:999px;font-weight:600;
+}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3.2rem);line-height:1.22;margin:.9rem 0 .8rem;
+  letter-spacing:.01em;font-weight:800;
+}
+h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;
+  background:linear-gradient(90deg,var(--gold-soft),transparent);z-index:-1;border-radius:4px;
+}
+.hero p.lead{font-size:1.04rem;color:var(--ink-soft);max-width:38em;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.35rem;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(31,95,91,.3)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-3);background:#f2f9f7;transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;padding-top:1rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.42rem;color:var(--brand);font-weight:800;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover;
+  border:1px solid #fff;
+}
+.hero-badge{
+  position:absolute;bottom:-1rem;left:-.5rem;background:#fff;border-radius:14px;padding:.7rem .95rem;
+  box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;border:1px solid var(--line);
+  max-width:min(88%,320px);
+}
+.hero-badge b{font-size:.86rem;color:var(--brand)}
+.hero-badge span{font-size:.74rem;color:var(--ink-soft);display:block}
+
+/* Sections */
+section{padding:clamp(2.6rem,5.5vw,4.6rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.9rem}
+.section-head .kicker{font-size:.76rem;letter-spacing:.2em;color:var(--gold);font-weight:700;text-transform:uppercase}
+h2{font-size:clamp(1.5rem,2.9vw,2.1rem);line-height:1.32;margin:.45rem 0 .7rem;font-weight:800}
+h3{font-size:1.06rem;margin:0 0 .45rem;font-weight:700}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* Story */
+.story{background:#fff;border-block:1px solid var(--line)}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.8rem);align-items:start}
+.story p{color:var(--ink-soft);margin:0 0 1rem}
+.story blockquote{
+  margin:1.2rem 0 0;border-left:4px solid var(--gold);padding:.2rem 0 .2rem 1rem;
+  color:var(--ink);font-size:1rem;font-style:normal;background:linear-gradient(90deg,#fdf6e8,transparent);
+  border-radius:0 10px 10px 0;
+}
+.story figure{margin:0}
+.story figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:3/2;object-fit:cover}
+.story figure figcaption{font-size:.78rem;color:var(--ink-soft);margin-top:.55rem}
+.timeline{list-style:none;margin:1.4rem 0 0;padding:0}
+.timeline li{position:relative;padding-left:1.5rem;margin-bottom:1rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.55rem;height:.55rem;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 4px rgba(47,138,126,.15);
+}
+.timeline li b{display:block;color:var(--ink);font-size:.94rem}
+.timeline li span{font-size:.88rem;color:var(--ink-soft)}
+
+/* Products */
+.products-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card .tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.08em;color:#0d2b28;
+  background:var(--brand-3);border-radius:999px;padding:.2rem .62rem;
+}
+.card p{margin:0;color:var(--ink-soft);font-size:.9rem}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-soft)}
+.price{color:var(--gold);font-weight:800;font-size:1rem}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;cursor:pointer;font-weight:500;transition:.18s;
+}
+.tab:hover{border-color:var(--brand-3);color:var(--brand)}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;font-size:.88rem;
+  background:#fff;color:var(--ink);min-width:180px;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,138,126,.15)}
+.filter-note{font-size:.82rem;color:var(--ink-soft);margin:0 0 1rem;min-height:1.3em}
+.empty{
+  display:none;text-align:center;padding:2.2rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-soft);background:#fff;
+}
+.empty.show{display:block}
+
+/* Craft */
+.craft{background:linear-gradient(180deg,#eef5f3,#f9fcfb);border-block:1px solid var(--line)}
+.craft-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  position:relative;overflow:hidden;
+}
+.step::after{
+  content:attr(data-step);position:absolute;right:.6rem;top:-.35rem;font-size:3.4rem;font-weight:800;
+  color:rgba(31,95,91,.07);line-height:1;
+}
+.step h3{color:var(--brand)}
+.step p{margin:0;color:var(--ink-soft);font-size:.9rem}
+
+/* Knowledge / article */
+.know-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:1.4rem;align-items:start}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.35rem;
+  margin-bottom:1.1rem;transition:box-shadow .2s ease,border-color .2s ease;
+}
+.article-card:hover{border-color:var(--brand-3);box-shadow:var(--shadow)}
+.article-card .meta{font-size:.78rem;color:var(--gold);font-weight:600;letter-spacing:.05em}
+.article-card h3{margin-top:.35rem}
+.article-card p{margin:.35rem 0 0;color:var(--ink-soft);font-size:.92rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.85rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .78rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  transition:.18s;font-weight:500;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand);background:#f3faf8}
+.icon-btn.liked{background:#fdeeee;border-color:#f0b6b6;color:#b23b3b}
+.icon-btn.faved{background:#fdf6e6;border-color:var(--gold-soft);color:var(--gold)}
+.aside-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+}
+.aside-box h3{color:var(--brand)}
+.aside-box ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-soft);font-size:.9rem}
+.aside-box li{margin-bottom:.45rem}
+.quote-card{
+  margin-top:1.1rem;background:linear-gradient(140deg,var(--brand),#123c3a);
+  color:#eaf5f2;border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);
+}
+.quote-card p{margin:0;font-size:.95rem;line-height:1.8}
+.quote-card cite{display:block;margin-top:.8rem;font-size:.8rem;color:var(--brand-3);font-style:normal}
+
+/* FAQ */
+.faq{background:#fff;border-block:1px solid var(--line)}
+.faq-item{border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4faf8}
+.faq-q .chev{flex:0 0 auto;color:var(--brand);transition:transform .2s ease;font-size:.85rem}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--ink-soft);font-size:.92rem;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+/* Contact / submit */
+.contact{padding-bottom:clamp(3rem,7vw,5.5rem)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.panel p{color:var(--ink-soft);font-size:.92rem}
+.field{margin-bottom:.9rem}
+.field label{display:block;font-size:.82rem;font-weight:600;color:var(--ink);margin-bottom:.3rem}
+.field input,.field textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.62rem .8rem;font-size:.9rem;
+  font-family:inherit;color:var(--ink);background:#fcfdfd;
+}
+.field textarea{min-height:96px;resize:vertical}
+.field input:focus,.field textarea:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,138,126,.14)}
+.form-msg{font-size:.85rem;color:var(--brand);min-height:1.4em}
+
+/* Footer */
+.site-footer{background:#123c3a;color:#cfe6e1;padding:2.8rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em}
+.site-footer p,.site-footer li{font-size:.86rem;color:#a9c7c2}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#cfe6e1}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8fb2ad;
+}
+.footer-logo{display:flex;gap:.55rem;align-items:center;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.7rem}
+.footer-logo .logo-mark{box-shadow:none}
+
+/* Toast & Top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,24px);
+  background:#123c3a;color:#eaf5f2;border-radius:999px;padding:.6rem 1.15rem;font-size:.86rem;
+  box-shadow:0 12px 28px rgba(18,60,58,.4);opacity:0;pointer-events:none;transition:.28s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.25s ease;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(18,36,40,.55);display:none;place-items:center;z-index:90;padding:1.2rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;width:min(460px,100%);
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-box h3{color:var(--brand);font-size:1.1rem}
+.modal-box p{font-size:.9rem;color:var(--ink-soft)}
+.modal-close{
+  float:right;border:0;background:#f0f5f4;color:var(--ink-soft);border-radius:50%;width:2rem;height:2rem;
+  cursor:pointer;font-size:.95rem;line-height:1;
+}
+.modal-close:hover{background:var(--brand-3);color:#0d2b28}
+
+/* Media */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .story-grid,.know-grid,.contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-links{
+    display:none;position:absolute;left:4vw;right:4vw;top:calc(100% + .4rem);
+    flex-direction:column;align-items:stretch;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:.6rem;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.62rem .8rem}
+  .hero-stats{gap:1.1rem}
+  .hero-badge{left:0;right:0;bottom:-.8rem;max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .logo small{display:none}
+}
+@media (max-width:420px){
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+  .card-meta{flex-direction:column;align-items:flex-start;gap:.25rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="父承子液首页">
+      <span class="logo-mark" aria-hidden="true">承</span>
+      <span>父承子液<small>FATHER TO SON</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#products">系列产品</a></li>
+        <li><a href="#craft">古法工艺</a></li>
+        <li><a href="#knowledge">传承笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact" class="nav-cta">预约定藏</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">家族手作 · 小瓶陈藏</span>
+        <h1>父承子液，<em>父辈的手温</em>传到下一辈</h1>
+        <p class="lead">一支笔、一本旧账本、一坛封泥。父承子液把家族里说不出口的牵挂，装进可以慢慢喝的小瓶里。我们只做三件事：找回老配方、守住慢工序、让每一代人都能续写自己的年份。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看系列产品</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享这份传承</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1963</strong><span>手写配方起始年份</span></div>
+          <div><strong>47</strong><span>代代核校的原料批次</span></div>
+          <div><strong>180天</strong><span>最短静置养味周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=70" alt="父承子液家族小瓶陈藏陈列于木桌上的画面" loading="lazy" width="900" height="675">
+        <figcaption class="hero-badge">
+          <b>父承子液 · 陈藏系列</b>
+          <span>父辈配料，子辈守坛，每瓶可续写年份</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="wrap story-grid">
+      <div>
+        <div class="section-head">
+          <span class="kicker">BRAND STORY</span>
+          <h2>父承子液从一本被水泡过的手写账本开始</h2>
+          <p>我们相信传承不是把旧东西供起来，而是让它继续被使用、被讨论、被翻新。</p>
+        </div>
+        <p>父承子液的起点并不体面。上世纪六十年代，一位在南方小城做药材铺账房的父亲，为了给常年劳作的长辈调理身体，把陈皮、桂圆、黄精等十二味原料的配比记在账本背面。配比旁还写着时间、天气和一句“今年雨水多，糖少放半两”。这本子后来被水浸过，字迹晕开，剩下的部分反而更清楚：父承子液要传的不是神秘配方，而是这份看天吃饭、随季调整的耐心。</p>
+        <p>多年以后，他的儿子在整理旧物时发现这本册子，把它一页页誊抄、补齐、验证，才做出第一瓶成型的父承子液。后来我们把每一批的记录方式保留下来：原料产地、入坛日期、温度、开坛时的气味与口感，全部手写存档。子辈喝的是同一口味道，但手里握着的是属于自己这一代的新记录。</p>
+        <blockquote>“父承子液不是把父亲的方子照搬一遍，而是把他做事的那口气接过来。”——品牌第三代记录人</blockquote>
+        <ul class="timeline">
+          <li><b>1963 · 第一份手写配比</b><span>账本背面记下十二味原料与季节调整方法。</span></li>
+          <li><b>1998 · 首次完整复现</b><span>儿子完成家族第一次连贯的三年陈藏试验。</span></li>
+          <li><b>2016 · 小瓶化与标准化</b><span>父承子液改为小瓶分装，独立年份可追溯。</span></li>
+          <li><b>2024 · 传承笔记公开</b><span>把工艺记录与答疑整理成册，供爱好者查阅。</span></li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1516594798947-e65505dbb29d?auto=format&fit=crop&w=800&q=70" alt="父承子液的手写配方账本与陶坛静置于案几" loading="lazy" width="800" height="533">
+        <figcaption>父承子液的手写账本是品牌最核心的资产，每一坛都能找到对应的一页。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SERIES</span>
+        <h2>父承子液系列：按季节、按人群、按年份选</h2>
+        <p>父承子液目前保留三条主线。我们不做过量添加，也不追求入口的强烈刺激，更在意喝完之后的舒展与回甘。可用下方标签与搜索快速筛选，寻找适合自己那一瓶。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="tab active" data-filter="all" type="button">全部</button>
+        <button class="tab" data-filter="classic" type="button">经典陈藏</button>
+        <button class="tab" data-filter="season" type="button">四季轻饮</button>
+        <button class="tab" data-filter="gift" type="button">礼盒与纪念</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索产品</label>
+          <input id="searchInput" type="search" placeholder="搜索：陈皮、黄精、礼盒…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部 6 款父承子液产品。</p>
+
+      <div class="products-grid" id="productGrid">
+        <article class="card" data-cat="classic" data-keywords="陈皮 黄精 陈藏 三年 养生">
+          <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=700&q=70" alt="父承子液陈皮黄精三年陈藏小瓶产品图" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">经典陈藏</span>
+            <h3>陈皮黄精 · 三年陈藏</h3>
+            <p>新会陈皮配九蒸黄精，陶坛静置三年。入口先陈皮香、后黄精甜，是父承子液销量最稳的一款。</p>
+            <div class="card-meta"><span>180ml · 43度</span><span class="price">¥168</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="classic" data-keywords="桂圆 红枣 小瓶 冬季">
+          <img src="https://images.unsplash.com/photo-1574359411659-15573a27fd0c?auto=format&fit=crop&w=700&q=70" alt="父承子液桂圆红枣小瓶款产品展示" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">经典陈藏</span>
+            <h3>桂圆红枣 · 冬日小瓶</h3>
+            <p>桂圆肉与红枣同蒸后入坛，口感偏圆润。适合围炉夜话、送长辈，一瓶一顿刚好。</p>
+            <div class="card-meta"><span>180ml · 38度</span><span class="price">¥148</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="season" data-keywords="四季 轻饮 低度 清爽">
+          <img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=700&q=70" alt="父承子液四季轻饮系列瓶装产品组合" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">四季轻饮</span>
+            <h3>四季轻饮 · 春醒</h3>
+            <p>低度轻口，配青梅干与佛手片。父承子液轻饮线面向初次接触的饮用者，冰镇更显清爽。</p>
+            <div class="card-meta"><span>150ml · 22度</span><span class="price">¥98</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="season" data-keywords="四季 轻饮 陈皮 佛手">
+          <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=700&q=70" alt="父承子液秋收款以陈皮与佛手为主料的小瓶" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">四季轻饮</span>
+            <h3>四季轻饮 · 秋收</h3>
+            <p>陈皮加佛手，香气偏果木，回甘明显。父承子液建议配温热茶点，慢慢饮。</p>
+            <div class="card-meta"><span>150ml · 22度</span><span class="price">¥108</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift" data-keywords="礼盒 纪念 双瓶 年份">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=70" alt="父承子液双瓶礼盒内含手写年份卡" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">礼盒纪念</span>
+            <h3>双瓶礼盒 · 手写年份卡</h3>
+            <p>经典陈藏两瓶装，附一张可亲手填写的年份卡。父承子液礼盒适合婚礼、乔迁与家族聚会。</p>
+            <div class="card-meta"><span>180ml×2</span><span class="price">¥318</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift" data-keywords="纪念 十年 收藏 编号">
+          <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=70" alt="父承子液十年纪念版带编号的收藏瓶" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">礼盒纪念</span>
+            <h3>十年纪念 · 编号收藏</h3>
+            <p>每年仅释放少量批次，瓶身编号可追溯到入坛日期。父承子液收藏款随箱附工艺记录摘页。</p>
+            <div class="card-meta"><span>250ml · 限量</span><span class="price">¥688</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有找到匹配的父承子液产品，试试更换关键词，或查看全部系列。</div>
+    </div>
+  </section>
+
+  <section class="craft" id="craft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CRAFT</span>
+        <h2>父承子液的五道慢工序</h2>
+        <p>工序没有秘密，难的是每次都做满。以下是父承子液坚持保留的手工环节，也是传承笔记里记录最细的部分。</p>
+      </div>
+      <div class="craft-grid">
+        <div class="step" data-step="01">
+          <h3>选料对季</h3>
+          <p>陈皮看年份与油胞，黄精看蒸制次数，桂圆看干爽度。父承子液不跨季凑数，原料不到就不开坛。</p>
+        </div>
+        <div class="step" data-step="02">
+          <h3>蒸料定香</h3>
+          <p>依配方分次蒸制，火候靠经验与温度计双确认。父承子液要求每一批的香气走向一致。</p>
+        </div>
+        <div class="step" data-step="03">
+          <h3>入坛静置</h3>
+          <p>陶坛封口后进入静置期，最短180天。记录员会定期开坛闻香、记温、记天气。</p>
+        </div>
+        <div class="step" data-step="04">
+          <h3>勾调复检</h3>
+          <p>同一年份不同坛之间有细微差异，父承子液按口感方向做轻微勾调，不掩盖原料本味。</p>
+        </div>
+        <div class="step" data-step="05">
+          <h3>小瓶分装</h3>
+          <p>小瓶减少开启后的氧化，也更适合日常饮用。父承子液每瓶印批次号，可查记录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="knowledge">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">NOTES</span>
+        <h2>父承子液传承笔记：读一读、评一评</h2>
+        <p>我们把配方背后的判断写出来，供同好参考。你可以点赞、收藏，也可以把链接复制给正在做家族记录的朋友。</p>
+      </div>
+      <div class="know-grid">
+        <div>
+          <article class="article-card">
+            <div class="meta">原料判断 · 2026-11-18</div>
+            <h3>为什么父承子液坚持用整片陈皮，而不是陈皮粉</h3>
+            <p>整片的油胞在慢浸过程中逐步释放香气，层次更清楚；粉末出味快，但尾段容易发苦。父承子液的做法是把整片陈皮先低温烘透，再随其他原料分批入坛，让香气跟着时间走，而不是一次性冲出来。</p>
+            <div class="actions">
+              <button class="icon-btn like" data-count="126" type="button">♥ 点赞 <b>126</b></button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-url="#knowledge">⧉ 复制链接</button>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <div class="meta">年份记录 · 2026-10-27</div>
+            <h3>一坛父承子液的记录页应该写什么</h3>
+            <p>我们的记录页固定六项：原料批次、入坛日期、静置温度区间、开坛闻香、口感回馈、调整备注。表格不追求漂亮，关键是把“为什么这样改”写下来。很多年后回看，父承子液的口碑不是广告带来的，而是这些手写细节积累出来的。</p>
+            <div class="actions">
+              <button class="icon-btn like" data-count="92" type="button">♥ 点赞 <b>92</b></button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-url="#knowledge">⧉ 复制链接</button>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <div class="meta">饮用建议 · 2026-09-14</div>
+            <h3>小瓶装的父承子液，怎么喝更合适</h3>
+            <p>经典陈藏系列建议常温小杯慢饮，配坚果或苏打饼干；四季轻饮可冷藏后加一片柠檬。父承子液不主张空腹大量饮用，也提醒每位饮用者量力而行、理性选择。家庭聚会时，一瓶分给四五人，刚好是聊完一段往事的时间。</p>
+            <div class="actions">
+              <button class="icon-btn like" data-count="148" type="button">♥ 点赞 <b>148</b></button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-url="#knowledge">⧉ 复制链接</button>
+            </div>
+          </article>
+        </div>
+
+        <aside>
+          <div class="aside-box">
+            <h3>传承笔记关键词</h3>
+            <ul>
+              <li>父承子液：品牌名，也指父辈手作、子辈续写的记录方式</li>
+              <li>年代配方：按季节调整比例的手写账本</li>
+              <li>小瓶陈藏：以陶坛静置后分装的慢酿形态</li>
+              <li>陈皮黄精：父承子液经典陈藏的主料组合</li>
+              <li>记录页：可追溯的原料、日期与感官描述</li>
+            </ul>
+          </div>
+          <div class="quote-card">
+            <p>“如果有一天我父亲说不出话了，我希望还能从这瓶里尝到他的季节判断。父承子液把话留在了味道里。”</p>
+            <cite>—— 父承子液消费者手记</cite>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于父承子液的常见问题</h2>
+        <p>点击问题展开，了解原料、年份、保存与预约方式。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">父承子液的“父承子液”具体指什么？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>父承子液既是我们品牌名，也指一种记录方法：父辈把原料、季节与手感写下来，子辈接着写。它不是一句口号，而是一整套可追溯的批次与年份档案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">不同年份的经典陈藏差别大吗？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>差别主要来自原料当年的干湿程度与静置温度。父承子液不靠调配掩盖年份差异，反而把差异当作记录的一部分，并在每瓶的批次号上标明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">开瓶后如何保存？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>建议避光、常温、直立放置，并尽快饮用。父承子液的小瓶设计就是为了减少反复开启造成的风味变化；不要长期敞口，也无需刻意冷藏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">能否把家族配方交给父承子液代做？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>可以。我们提供配方整理与试制服务，前提是原料来源清楚、配方可复现。父承子液会协助建立记录页，并保留原配方的手写照片作为档案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何预约限量款与礼盒？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>限量款每年开放少量批次。请通过下方表单留下联系方式与所需年份，父承子液会在批次确认后回电说明价格与交付方式。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">RESERVE</span>
+        <h2>预约定藏，或把家族配方交给我们试制</h2>
+        <p>留下你的需求，父承子液的记录人会在一到两个工作日内回复。我们更愿意先聊清楚原料与用途，再谈数量。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="panel">
+          <h3>预约登记</h3>
+          <form id="reserveForm" novalidate>
+            <div class="field">
+              <label for="name">称呼</label>
+              <input id="name" name="name" type="text" placeholder="例如：陈先生" required>
+            </div>
+            <div class="field">
+              <label for="phone">联系方式</label>
+              <input id="phone" name="phone" type="tel" placeholder="手机号或邮箱" required>
+            </div>
+            <div class="field">
+              <label for="need">想了解的内容</label>
+              <textarea id="need" name="need" placeholder="例如：三年陈藏双瓶礼盒、家族配方试制、年份记录咨询"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">提交预约</button>
+            <p class="form-msg" id="formMsg" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="panel">
+          <h3>记录人窗口</h3>
+          <p>父承子液目前只设一个对外窗口，避免消息在多个渠道里被遗漏。电话与邮箱均在工作日 09:30–18:00 有人值守。</p>
+          <ul>
+            <li>试制与配方沟通：周一至周五 上午 10:00 起</li>
+            <li>礼盒与限量款咨询：周二、周四 下午 14:00 起</li>
+            <li>旧坛维护与换装建议：需提前提供批次号</li>
+          </ul>
+          <p style="margin-top:1rem;font-size:.86rem">提示：父承子液倡导理性饮用，未成年人不建议接触相关产品。</p>
+          <button class="btn btn-ghost" id="authorBtn" type="button">查看记录人信息</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">承</span>父承子液</div>
+        <p>父承子液专注家族传承配方的小瓶陈藏，以手写记录、慢工静置与批次追溯，让父辈的手温在子辈手上继续。</p>
+      </div>
+      <div>
+        <h4>系列</h4>
+        <ul>
+          <li><a href="#products">经典陈藏</a></li>
+          <li><a href="#products">四季轻饮</a></li>
+          <li><a href="#products">礼盒与纪念</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#craft">古法工艺</a></li>
+          <li><a href="#knowledge">传承笔记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#contact">预约定藏</a></li>
+          <li><a href="#contact">家族配方试制</a></li>
+          <li><a href="#contact">批次追溯咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 父承子液 · 家族传承配方小瓶陈藏</span>
+      <span>理性饮用 · 适量为宜 · 未成年人不建议接触</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭">✕</button>
+    <h3 id="authorTitle">记录人信息</h3>
+    <p><strong>周砚</strong>，父承子液第三代记录人。负责配方归档、批次追溯与传承笔记整理。自2016年起参与小瓶化改造，主导建立六项记录页标准。</p>
+    <p>工作偏好：先看原料，再谈口味；先写清楚为什么改，再写改了什么。若你的家族也有手写配方，欢迎通过预约表单联系，我们愿意一起把它整理成可读、可续写的记录。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var navLinks = document.getElementById("navLinks");
+  navToggle.addEventListener("click", function(){
+    var open = navLinks.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "✕" : "☰";
+  });
+  navLinks.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 768){
+      navLinks.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "☰";
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* 产品筛选 + 搜索 */
+  var tabs = document.querySelectorAll(".tab");
+  var cards = document.querySelectorAll("#productGrid .card");
+  var searchInput = document.getElementById("searchInput");
+  var filterNote = document.getElementById("filterNote");
+  var emptyState = document.getElementById("emptyState");
+  var activeFilter = "all";
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute("data-cat");
+      var text = (card.textContent + " " + card.getAttribute("data-keywords")).toLowerCase();
+      var matchCat = (activeFilter === "all" || cat === activeFilter);
+      var matchQ = (q === "" || text.indexOf(q) !== -1);
+      var show = matchCat && matchQ;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    emptyState.classList.toggle("show", visible === 0);
+    filterNote.textContent = visible === 0
+      ? "当前筛选没有匹配结果。"
+      : "当前展示 " + visible + " 款父承子液产品。";
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener("click", function(){
+      tabs.forEach(function(t){ t.classList.remove("active"); });
+      tab.classList.add("active");
+      activeFilter = tab.getAttribute("data-filter");
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener("input", applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener("click", function(e){
+    var btn = e.target.closest(".icon-btn");
+    if(!btn) return;
+
+    if(btn.classList.contains("like")){
+      var base = parseInt(btn.getAttribute("data-count"),10);
+      var liked = btn.classList.toggle("liked");
+      var num = liked ? base + 1 : base;
+      btn.innerHTML = "♥ 点赞 <b>" + num + "</b>";
+      btn.setAttribute("aria-pressed", liked ? "true" : "false");
+      showToast(liked ? "已为这篇传承笔记点赞" : "已取消点赞");
+    }
+
+    if(btn.classList.contains("fav")){
+      var faved = btn.classList.toggle("faved");
+      btn.textContent = faved ? "★ 已收藏" : "☆ 收藏";
+      showToast(faved ? "已收藏到父承子液笔记本" : "已取消收藏");
+    }
+
+    if(btn.classList.contains("copy")){
+      var link = window.location.href.split("#")[0] + btn.getAttribute("data-url");
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast("链接已复制，可分享给家人");
+        }).catch(function(){
+          showToast("复制失败，请手动复制地址栏链接");
+        });
+      } else {
+        showToast("当前环境不支持一键复制，请手动复制地址栏链接");
+      }
+    }
+  });
+
+  /* 分享按钮 */
+  document.getElementById("shareBtn").addEventListener("click", function(){
+    if(navigator.share){
+      navigator.share({title:"父承子液｜父辈手作，子辈续写", text:"一支笔、一本旧账本、一坛封泥。", url:window.location.href})
+        .catch(function(){});
+    } else {
+      showToast("已生成分享提示：把链接发给你的家人吧");
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll(".faq-q").forEach(function(q){
+    q.addEventListener("click", function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle("open");
+      q.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  /* 预约表单反馈 */
+  var reserveForm = document.getElementById("reserveForm");
+  var formMsg = document.getElementById("formMsg");
+  reserveForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = document.getElementById("name").value.trim();
+    var phone = document.getElementById("phone").value.trim();
+    if(!name || !phone){
+      formMsg.style.color = "#b23b3b";
+      formMsg.textContent = "请先填写称呼与联系方式，记录人才好回复你。";
+      return;
+    }
+    formMsg.style.color = "";
+    formMsg.textContent = "已收到预约，父承子液记录人将在一到两个工作日内联系你。";
+    reserveForm.reset();
+    showToast("预约已提交");
+  });
+
+  /* 作者弹窗 */
+  var modal = document.getElementById("authorModal");
+  document.getElementById("authorBtn").addEventListener("click", function(){
+    modal.classList.add("show");
+    document.getElementById("modalClose").focus();
+  });
+  document.getElementById("modalClose").addEventListener("click", function(){
+    modal.classList.remove("show");
+  });
+  modal.addEventListener("click", function(e){
+    if(e.target === modal) modal.classList.remove("show");
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape") modal.classList.remove("show");
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    toTop.classList.toggle("show", window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "@id":"https://www.fuchengziye.example/#brand",
+      "name":"父承子液",
+      "description":"父承子液是专注家族传承配方的养生小瓶陈藏品牌，以手写记录、慢工静置与批次追溯为特色。",
+      "slogan":"父辈手作，子辈续写",
+      "url":"https://www.fuchengziye.example/"
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.fuchengziye.example/#website",
+      "name":"父承子液官方网站",
+      "url":"https://www.fuchengziye.example/",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.fuchengziye.example/#brand"},
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.fuchengziye.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.fuchengziye.example/#faq",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"父承子液的“父承子液”具体指什么？",
+          "acceptedAnswer":{"@type":"Answer","text":"父承子液既是品牌名，也指一种记录方法：父辈把原料、季节与手感写下来，子辈接着写，形成可追溯的批次与年份档案。"}
+        },
+        {
+          "@type":"Question",
+          "name":"不同年份的经典陈藏差别大吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"差别主要来自原料当年的干湿程度与静置温度，父承子液保留年份差异并在批次号上标明。"}
+        },
+        {
+          "@type":"Question",
+          "name":"开瓶后如何保存？",
+          "acceptedAnswer":{"@type":"Answer","text":"建议避光、常温、直立放置并尽快饮用，小瓶分装可减少反复开启造成的风味变化。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
